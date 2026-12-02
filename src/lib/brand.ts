@@ -9,5 +9,5 @@ export const brand = {
   emailHref: "mailto:partnership@getrapidfix.com",
   address: "13740 N Hwy 183, Austin, TX 78750",
   facebook: "https://www.facebook.com/profile.php?id=61589121953032",
-  maps: "https://maps.app.goo.gl/92i6HXrRf2TmmBqZ7",
+  maps: "https://maps.app.goo.gl/AEC3ZCiFghxUoeYD9?g_st=ifm",
 };
