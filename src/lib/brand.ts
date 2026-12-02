@@ -7,7 +7,7 @@ export const brand = {
   phoneHref: "tel:+19154654014",
   email: "partnership@getrapidfix.com",
   emailHref: "mailto:partnership@getrapidfix.com",
-  address: "3500 Sunbowl Dr, El Paso, TX 79902",
+  address: "13740 N Hwy 183, Austin, TX 78750",
   facebook: "https://www.facebook.com/profile.php?id=61589121953032",
   maps: "https://maps.app.goo.gl/92i6HXrRf2TmmBqZ7",
 };
