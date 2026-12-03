@@ -19,9 +19,9 @@ const HeroSection = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
           >
-            <span className="inline-block text-primary text-sm font-semibold mb-5">
+            {/* <span className="inline-block text-primary text-sm font-semibold mb-5">
               EL PASO, TEXAS
-            </span>
+            </span> */}
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-extrabold text-foreground leading-tight mb-6">
               Rapid<span className="text-primary">Fix</span> LLC
             </h1>
